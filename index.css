@@ -1,0 +1,4 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html,body{overflow-x:hidden}
+body{background:#0b1017;color:#e6edf3;font-family:Manrope,system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
